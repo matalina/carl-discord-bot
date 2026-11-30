@@ -1,10 +1,10 @@
 [Unit]
-Description=Discord bot
+Description=Carl Discord bot
 After=network-online.target
 Wants=network-online.target
 
 [Service]
-WorkingDirectory=%h/projects/discord-bot
+WorkingDirectory=%h/projects/carl-discord-bot
 ExecStart=/usr/bin/env node --env-file=.env src/index.js
 Restart=on-failure
 RestartSec=10
