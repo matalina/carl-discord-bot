@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "start": "node --env-file=.env src/index.js",
-    "deploy": "node --env-file=.env src/deploy-commands.js"
+    "deploy": "node --env-file=.env src/deploy-commands.js",
+    "dev": "node --env-file=.env.dev --watch src/index.js",
+    "deploy:dev": "node --env-file=.env.dev src/deploy-commands.js"
   },
   "engines": {
     "node": ">=22"
